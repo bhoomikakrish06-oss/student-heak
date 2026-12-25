@@ -1,0 +1,4 @@
+student heak
+name:bhoomika
+usn:4GW25CS020
+department:CSE
